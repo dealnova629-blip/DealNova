@@ -32,7 +32,12 @@ def build():
         # GitHub Pages is reserved for the demo. Live output requires a separate authorized deployment.
         if os.getenv('GITHUB_ACTIONS')=='true' or cfg['mode']!='live' or os.getenv('DEALNOVA_APPROVED')!='yes' or not all(cfg.get('checks',{}).get(k) is True for k in CHECKS): raise ValueError('Commercial mode blocked')
         # Only operator-provided, authorized local exports; no scraping or unverified remote requests.
-        rows=json.loads(pathlib.Path(os.environ['DEALNOVA_FEED_FILE']).read_text(encoding='utf-8'))
+        from partners import collect
+        items,report=collect(os.environ['DEALNOVA_FEED_DIR'],cfg,at)
+        print(json.dumps(report))
+        if not items: raise ValueError('No approved fresh offers')
+        rows=items
+        cfg['allowed_hosts']=sorted({h for p in cfg['partners'].values() for h in p.get('allowed_hosts',[])})
     if not isinstance(rows,list): raise ValueError('Expected JSON array')
     items,rejected=normalize(rows,cfg,demo,at)
     data=dict(demo=demo,currency=cfg['currency'],updated=at.isoformat(),items=items,rejected=rejected)

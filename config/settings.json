@@ -14,5 +14,43 @@
     "commercial_host": false,
     "image_rights": false,
     "target_market": false
+  },
+  "partners": {
+    "temu": {
+      "approved": false,
+      "feed_rights": false,
+      "payment_verified": false,
+      "allowed_hosts": []
+    },
+    "jumia": {
+      "approved": false,
+      "feed_rights": false,
+      "payment_verified": false,
+      "allowed_hosts": []
+    },
+    "aliexpress": {
+      "approved": false,
+      "feed_rights": false,
+      "payment_verified": false,
+      "allowed_hosts": []
+    },
+    "amazon": {
+      "approved": false,
+      "feed_rights": false,
+      "payment_verified": false,
+      "allowed_hosts": []
+    },
+    "admitad": {
+      "approved": false,
+      "feed_rights": false,
+      "payment_verified": false,
+      "allowed_hosts": []
+    },
+    "awin": {
+      "approved": false,
+      "feed_rights": false,
+      "payment_verified": false,
+      "allowed_hosts": []
+    }
   }
 }
