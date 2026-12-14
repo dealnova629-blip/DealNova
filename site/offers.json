@@ -1,0 +1,31 @@
+{
+  "demo": true,
+  "currency": "MAD",
+  "updated": "2026-12-14T09:06:01.655423+00:00",
+  "items": [
+    {
+      "title": "Lampe de bureau — exemple",
+      "category": "Maison",
+      "price": 129.0,
+      "old_price": 159.0
+    },
+    {
+      "title": "Sac de voyage — exemple",
+      "category": "Voyage",
+      "price": 249.0,
+      "old_price": 299.0
+    },
+    {
+      "title": "Accessoire de cuisine — exemple",
+      "category": "Cuisine",
+      "price": 79.0,
+      "old_price": 99.0
+    },
+    {
+      "title": "Tapis de sport — exemple",
+      "category": "Sport",
+      "price": 119.0,
+      "old_price": 149.0
+    }
+  ]
+}
