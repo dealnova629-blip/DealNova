@@ -1,1 +1,18 @@
-{"mode":"demo","currency":"MAD","feed_url":"","allowed_hosts":[],"compliance_approved":false}
+{
+  "mode": "demo",
+  "currency": "MAD",
+  "feed_url": "",
+  "allowed_hosts": [],
+  "compliance_approved": false,
+  "checks": {
+    "tax": false,
+    "exchange": false,
+    "privacy": false,
+    "trademark": false,
+    "employment": false,
+    "affiliate_terms": false,
+    "commercial_host": false,
+    "image_rights": false,
+    "target_market": false
+  }
+}

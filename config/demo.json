@@ -1,1 +1,62 @@
-[{"title":"Lampe de bureau — exemple","category":"Maison","price":129,"old_price":159},{"title":"Sac de voyage — exemple","category":"Voyage","price":249,"old_price":299},{"title":"Accessoire de cuisine — exemple","category":"Cuisine","price":79,"old_price":99},{"title":"Tapis de sport — exemple","category":"Sport","price":119,"old_price":149}]
+[
+  {
+    "title": "Lampe de bureau",
+    "category": "Maison",
+    "price": 129
+  },
+  {
+    "title": "Sac de voyage",
+    "category": "Voyage",
+    "price": 249
+  },
+  {
+    "title": "Ustensiles de cuisine",
+    "category": "Cuisine",
+    "price": 79
+  },
+  {
+    "title": "Tapis de sport",
+    "category": "Sport",
+    "price": 119
+  },
+  {
+    "title": "Sac à main",
+    "category": "Mode",
+    "price": 189
+  },
+  {
+    "title": "Organisateur automobile",
+    "category": "Auto",
+    "price": 89
+  },
+  {
+    "title": "Trousse de toilette",
+    "category": "Beauté",
+    "price": 69
+  },
+  {
+    "title": "Puzzle éducatif",
+    "category": "Loisirs",
+    "price": 99
+  },
+  {
+    "title": "Panier de rangement",
+    "category": "Maison",
+    "price": 109
+  },
+  {
+    "title": "Gourde isotherme",
+    "category": "Sport",
+    "price": 139
+  },
+  {
+    "title": "Moulin à épices",
+    "category": "Cuisine",
+    "price": 59
+  },
+  {
+    "title": "Écharpe légère",
+    "category": "Mode",
+    "price": 79
+  }
+]

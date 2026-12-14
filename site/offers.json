@@ -1,31 +1,92 @@
 {
   "demo": true,
   "currency": "MAD",
-  "updated": "2026-12-14T09:06:01.655423+00:00",
+  "updated": "2026-12-14T12:48:38.423502+00:00",
   "items": [
     {
-      "title": "Lampe de bureau — exemple",
+      "title": "Lampe de bureau",
       "category": "Maison",
       "price": 129.0,
-      "old_price": 159.0
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
     },
     {
-      "title": "Sac de voyage — exemple",
+      "title": "Sac de voyage",
       "category": "Voyage",
       "price": 249.0,
-      "old_price": 299.0
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
     },
     {
-      "title": "Accessoire de cuisine — exemple",
+      "title": "Ustensiles de cuisine",
       "category": "Cuisine",
       "price": 79.0,
-      "old_price": 99.0
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
     },
     {
-      "title": "Tapis de sport — exemple",
+      "title": "Tapis de sport",
       "category": "Sport",
       "price": 119.0,
-      "old_price": 149.0
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Sac à main",
+      "category": "Mode",
+      "price": 189.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Organisateur automobile",
+      "category": "Auto",
+      "price": 89.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Trousse de toilette",
+      "category": "Beauté",
+      "price": 69.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Puzzle éducatif",
+      "category": "Loisirs",
+      "price": 99.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Panier de rangement",
+      "category": "Maison",
+      "price": 109.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Gourde isotherme",
+      "category": "Sport",
+      "price": 139.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Moulin à épices",
+      "category": "Cuisine",
+      "price": 59.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
+    },
+    {
+      "title": "Écharpe légère",
+      "category": "Mode",
+      "price": 79.0,
+      "merchant": "Exemple fictif",
+      "currency": "MAD"
     }
-  ]
+  ],
+  "rejected": 0
 }
